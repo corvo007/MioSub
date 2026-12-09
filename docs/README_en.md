@@ -16,12 +16,12 @@
   </p>
 
   <p>
-    <a href="https://github.com/corvo007/Gemini-Subtitle-Pro/stargazers"><img src="https://img.shields.io/github/stars/corvo007/Gemini-Subtitle-Pro?style=flat-square&logo=github&color=yellow" alt="GitHub Stars"></a>
-    <a href="https://github.com/corvo007/Gemini-Subtitle-Pro/releases"><img src="https://img.shields.io/github/v/release/corvo007/Gemini-Subtitle-Pro?style=flat-square&logo=github&color=blue" alt="GitHub Release"></a>
-    <a href="https://github.com/corvo007/Gemini-Subtitle-Pro/releases"><img src="https://img.shields.io/github/downloads/corvo007/Gemini-Subtitle-Pro/total?style=flat-square&logo=github&color=orange" alt="Downloads"></a>
-    <a href="https://github.com/corvo007/Gemini-Subtitle-Pro/actions"><img src="https://img.shields.io/github/actions/workflow/status/corvo007/Gemini-Subtitle-Pro/release.yml?style=flat-square&logo=github&label=Build" alt="Build Status"></a>
-    <a href="https://github.com/corvo007/Gemini-Subtitle-Pro/blob/main/LICENSE"><img src="https://img.shields.io/github/license/corvo007/Gemini-Subtitle-Pro?style=flat-square&color=green" alt="License"></a>
-    <a href="https://deepwiki.com/corvo007/Gemini-Subtitle-Pro"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
+    <a href="https://github.com/corvo007/MioSub/stargazers"><img src="https://img.shields.io/github/stars/corvo007/MioSub?style=flat-square&logo=github&color=yellow" alt="GitHub Stars"></a>
+    <a href="https://github.com/corvo007/MioSub/releases"><img src="https://img.shields.io/github/v/release/corvo007/MioSub?style=flat-square&logo=github&color=blue" alt="GitHub Release"></a>
+    <a href="https://github.com/corvo007/MioSub/releases"><img src="https://img.shields.io/github/downloads/corvo007/MioSub/total?style=flat-square&logo=github&color=orange" alt="Downloads"></a>
+    <a href="https://github.com/corvo007/MioSub/actions"><img src="https://img.shields.io/github/actions/workflow/status/corvo007/MioSub/release.yml?style=flat-square&logo=github&label=Build" alt="Build Status"></a>
+    <a href="https://github.com/corvo007/MioSub/blob/main/LICENSE"><img src="https://img.shields.io/github/license/corvo007/MioSub?style=flat-square&color=green" alt="License"></a>
+    <a href="https://deepwiki.com/corvo007/MioSub"><img src="https://img.shields.io/badge/Ask-DeepWiki-3B82F6?style=flat-square&logo=gitbook&logoColor=white" alt="Ask DeepWiki"></a>
   </p>
 
   <p>
@@ -156,7 +156,7 @@ Found a bug? Have a great idea?
 
 ## Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=corvo007/Gemini-Subtitle-Pro&type=Date)](https://star-history.dera.page/#corvo007/Gemini-Subtitle-Pro&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=corvo007/MioSub&type=Date)](https://star-history.dera.page/#corvo007/MioSub&Date)
 
 ---
 
