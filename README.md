@@ -105,13 +105,12 @@
 ### 三步上手
 
 1. **下载** — 访问 [Releases](https://github.com/corvo007/Gemini-Subtitle-Pro/releases)，选择对应平台安装包
-2. **配置** — 打开设置，填写 Gemini API Key（和Gemini Endpoint，注意只需要填写域名（如：https://yunwu.ai ）。如需使用本地 Whisper，请参考[完整文档](https://miosub.app/docs/guide/whisper)）
+2. **配置** — 打开设置，填写 Gemini API Key。如需使用本地 Whisper，请参考[完整文档](https://miosub.app/docs/guide/whisper)
 3. **开始** — 粘贴视频链接或导入本地文件
 
 > **提示**：
 >
 > - API Key 需支持 **Gemini 2.5/3 Flash** 和 **Gemini 3 Pro** 模型
-> - 推荐使用中转站（如 [云雾 API](https://yunwu.ai/register?aff=wmHr)）。这个中转站无需翻墙、无需信用卡、无最低充值限制，而且是我用过很多家中比较便宜，比较稳定，支持Gemini的功能比较多的一家。
 
 ---
 

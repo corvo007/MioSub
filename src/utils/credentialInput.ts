@@ -6,7 +6,7 @@
  *   1. Keys pasted with surrounding non-ASCII text crash `fetch()` with
  *      "String contains non ISO-8859-1 code point" when placed in an
  *      Authorization header.
- *   2. Endpoints pasted with stray whitespace (e.g. "yunwu.ai  https://…")
+ *   2. Endpoints pasted with stray whitespace (e.g. "example.com  https://…")
  *      or a trailing version segment produce malformed request URLs.
  */
 
